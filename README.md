@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.4):**
-  [MyStudyMate-1.4.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.4/MyStudyMate-1.4.apk)
+- **Latest release (v1.5):**
+  [MyStudyMate-1.5.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.5/MyStudyMate-1.5.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
@@ -76,6 +76,6 @@ rather than uninstalling it (uninstalling clears local app data).
   Storage when available; notes still work without it).
 - Profile photos are stored inline in the signed-in user's Firestore profile,
   so no Cloud Storage bucket is needed.
-- **Account → App update** reads `update.json`. When `versionCode` is greater
+- **Account ΓåÆ App update** reads `update.json`. When `versionCode` is greater
   than the installed build, the app shows the version and release notes and
   opens the APK download in the browser. It never silently installs an APK.
