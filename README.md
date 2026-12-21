@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.3):**
-  [MyStudyMate-1.3.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.3/MyStudyMate-1.3.apk)
+- **Latest release (v1.4):**
+  [MyStudyMate-1.4.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.4/MyStudyMate-1.4.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
@@ -48,6 +48,8 @@ rather than uninstalling it (uninstalling clears local app data).
   Unicode fallbacks for malformed formulas.
 - Older plain-text math such as `x^2`, `a_0`, `a_nx^n`, and `ax^2+bx+c` is
   recognized and rendered, including in section headings.
+- Multi-step math solutions in notes, quiz explanations, and chat are written
+  as numbered steps on separate lines instead of a single paragraph.
 
 ### Practice, guidance, and planning
 

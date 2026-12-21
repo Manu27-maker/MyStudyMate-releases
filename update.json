@@ -1,6 +1,6 @@
 {
-  "versionCode": 4,
-  "versionName": "1.3",
-  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.3/MyStudyMate-1.3.apk",
-  "notes": "Profile photo upload fixed: photos are now saved to your Firestore profile, so setting or changing your profile picture works. Includes the math rendering and update checker fixes from 1.2."
+  "versionCode": 5,
+  "versionName": "1.4",
+  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.4/MyStudyMate-1.4.apk",
+  "notes": "Math solutions are now formatted as short numbered steps on separate lines instead of one paragraph. Works for newly generated notes, quiz explanations and the chat tutor. Includes profile photo, math rendering and update fixes from 1.3."
 }
