@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.5/MyStudyMate-1.5.apk",
-  "notes": "Notes now render cleanly: Markdown markers are gone, section headings keep math rendered instead of uppercase LaTeX variables, and concept map / flowchart labels show readable Unicode math and fit the phone screen. New notes include key terms and a useful concept map. Includes numbered-step math solutions and profile photo fixes from 1.4."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.6/MyStudyMate-1.6.apk",
+  "notes": "Rebuild existing notes: rewrite a note's summary, sections, bullets, key terms, and concept map with the AI while keeping its title, rough notes, quiz, figures, appearance, and folder unchanged. Includes the clean math rendering, numbered solutions, and update fixes from 1.5."
 }
