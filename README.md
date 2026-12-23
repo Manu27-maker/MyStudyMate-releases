@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.5):**
-  [MyStudyMate-1.5.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.5/MyStudyMate-1.5.apk)
+- **Latest release (v1.6):**
+  [MyStudyMate-1.6.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.6/MyStudyMate-1.6.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
