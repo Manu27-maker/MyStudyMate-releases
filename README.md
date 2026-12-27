@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.6):**
-  [MyStudyMate-1.6.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.6/MyStudyMate-1.6.apk)
+- **Latest release (v1.7):**
+  [MyStudyMate-1.7.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.7/MyStudyMate-1.7.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
@@ -72,6 +72,11 @@ rather than uninstalling it (uninstalling clears local app data).
 ### Android extras and updates
 
 - Native Jetpack Compose UI with Material 3.
+- Full offline support: read cached desk and notes, keep editing notes, rough
+  notes, appearance, folders, quizzes, teach-back, weekly plans, and profile,
+  and sync automatically on reconnect with a global sync banner. Cached figures
+  render offline when available. AI and update checks show a clear offline
+  message.
 - Camera/gallery image upload and PDF figure extraction (figures use Firebase
   Storage when available; notes still work without it).
 - Profile photos are stored inline in the signed-in user's Firestore profile,
