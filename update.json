@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.6/MyStudyMate-1.6.apk",
-  "notes": "Rebuild existing notes: rewrite a note's summary, sections, bullets, key terms, and concept map with the AI while keeping its title, rough notes, quiz, figures, appearance, and folder unchanged. Includes the clean math rendering, numbered solutions, and update fixes from 1.5."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.7/MyStudyMate-1.7.apk",
+  "notes": "Full offline support: read cached desk and notes without a connection, edit notes, rough notes, appearance, folders, quizzes, teach-back, plans, and profile, then sync automatically when back online. Offline AI and update checks show clear messages. Includes the 1.6 Rebuild and clean math rendering updates."
 }
