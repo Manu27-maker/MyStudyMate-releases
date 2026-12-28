@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.7/MyStudyMate-1.7.apk",
-  "notes": "Full offline support: read cached desk and notes without a connection, edit notes, rough notes, appearance, folders, quizzes, teach-back, plans, and profile, then sync automatically when back online. Offline AI and update checks show clear messages. Includes the 1.6 Rebuild and clean math rendering updates."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.8/MyStudyMate-1.8.apk",
+  "notes": "Study loop: a derived Up next queue on the Pinboard with direct Start quiz, Teach back, and Open note actions; direct quiz, teach-back, and analysis links from every result; Covered X of Y points on teach-back; cached analysis that only reuses AI while attempts are unchanged, plus Analyze again; and read-only quiz and teach-back history in Analysis. Offline behavior and existing account data are unchanged."
 }

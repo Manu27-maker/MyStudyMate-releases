@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.7):**
-  [MyStudyMate-1.7.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.7/MyStudyMate-1.7.apk)
+- **Latest release (v1.8):**
+  [MyStudyMate-1.8.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.8/MyStudyMate-1.8.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
@@ -60,6 +60,10 @@ rather than uninstalling it (uninstalling clears local app data).
   review count, and a study streak.
 - Weekly study plan with per-session checkboxes, auto-planning pinboard, and
   a note-grounded chat tutor.
+- Study loop on Android: an Up next queue derived from existing mastery and
+  attempts, direct actions between quiz, teach-back, analysis, and notes,
+  per-attempt-signature analysis caching with Analyze again, and read-only
+  quiz and teach-back history in Analysis.
 
 ### Personalization, AI, and exports
 
