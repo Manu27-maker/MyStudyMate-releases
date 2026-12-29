@@ -15,8 +15,8 @@ This repository hosts the Android release APKs and the in-app update manifest.
 
 ## Download
 
-- **Latest release (v1.8):**
-  [MyStudyMate-1.8.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.8/MyStudyMate-1.8.apk)
+- **Latest release (v1.9):**
+  [MyStudyMate-1.9.apk](https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.9/MyStudyMate-1.9.apk)
   (Android 8.0+)
 - **All releases:**
   <https://github.com/Manu27-maker/MyStudyMate-releases/releases>
@@ -64,6 +64,9 @@ rather than uninstalling it (uninstalling clears local app data).
   attempts, direct actions between quiz, teach-back, analysis, and notes,
   per-attempt-signature analysis caching with Analyze again, and read-only
   quiz and teach-back history in Analysis.
+- Progress on the Android Pinboard: weekly goal progress from the current
+  plan, daily study status beside the streak, a zero-filled 7-day UTC
+  activity strip with totals, and a tap-to-open mastery-by-note list.
 
 ### Personalization, AI, and exports
 
@@ -81,6 +84,9 @@ rather than uninstalling it (uninstalling clears local app data).
   and sync automatically on reconnect with a global sync banner. Cached figures
   render offline when available. AI and update checks show a clear offline
   message.
+- Optional device-local daily study reminder per account on Android, with
+  a chosen reminder time, notification permission guidance, and generic
+  notification copy. Reminder settings stay on the device and are not synced.
 - Camera/gallery image upload and PDF figure extraction (figures use Firebase
   Storage when available; notes still work without it).
 - Profile photos are stored inline in the signed-in user's Firestore profile,

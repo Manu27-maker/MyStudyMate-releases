@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.8/MyStudyMate-1.8.apk",
-  "notes": "Study loop: a derived Up next queue on the Pinboard with direct Start quiz, Teach back, and Open note actions; direct quiz, teach-back, and analysis links from every result; Covered X of Y points on teach-back; cached analysis that only reuses AI while attempts are unchanged, plus Analyze again; and read-only quiz and teach-back history in Analysis. Offline behavior and existing account data are unchanged."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "url": "https://github.com/Manu27-maker/MyStudyMate-releases/releases/download/v1.9/MyStudyMate-1.9.apk",
+  "notes": "Study reminders and progress: an optional, device-local daily study reminder per account with notification permission and settings guidance, plus Pinboard weekly goal progress, daily status beside the streak, a zero-filled 7-day UTC activity strip with totals, and a mastery-by-note list. No new synced data or schema changes."
 }
